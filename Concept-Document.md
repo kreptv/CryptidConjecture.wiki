@@ -29,10 +29,10 @@
 * Simple and relaxing, featuring a score of natural sounds.
 
 ### Game Objectives
-The game objective is to clear all five regions. After clearing a region, there will be a random chance as to whether or not the player discovers a cryptid. After each failure, the chance to discover a cryptid will grow greater. When a cryptid is seen, the player will snap a photo of them. These photos will appear in the menu screen as an award. Once a cryptid has been discovered in each region, the game is considered complete.
+The game objective is to clear all five regions. After clearing a region, the player will uncover a cryptid. Once a cryptid has been discovered in each region, the game is considered complete.
 
 ### Sub-Objectives
-There will be multiple levels within each region. In each level, the player's goal is to clear all of the leaves off of the screen by shooting a projectile at them. As new regions are unlocked and the difficulty increases, the player will need to play around obstructive and immovable objects.
+There will be multiple levels within each region. In each level, the player's goal is to clear all of the pegs off of the screen by shooting a projectile at them. As new regions are unlocked and the difficulty increases, the player will need to clear different types of pegs.
 
 ## Premise
 A cryptozoologist is investigating sightings of mythological beasts across the world. They start close to home, but find themselves in wilder and harsher areas as their quest progresses. Will they eventually be able to best the frozen taiga and photograph the fabled dragon?
